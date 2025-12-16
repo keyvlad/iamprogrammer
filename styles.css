@@ -1,0 +1,284 @@
+
+.NSqIv {
+    width: 28px;          /* розмір як на зразку */
+    height: 28px;
+    color: #3b82f6;       /* синій колір (можна #2563eb для темнішого) */
+    margin-left: 200px;
+    
+}
+.uju{
+    text-decoration: none !important;
+}
+.lkkkl{
+    font-size: 25px;
+    padding-left: 20px;
+    
+    
+    
+}
+.gfdfg{
+    font-size: 15px;
+    
+}
+.phone-icon-wrapper {
+    display: inline-block;     /* щоб іконка була в рядку з текстом */
+}
+
+.phone-icon {
+    width: 48px;               /* розмір як на твоєму зразку */
+    height: 28px;
+    color: #000000;            /* синій колір (можна змінити на #2563eb для темнішого) */
+    transition: color 0.3s ease;
+}
+
+.phone-icon:hover {
+    color: #1d4ed8;            /* трохи темніший при наведенні (опціонально) */
+}
+.hghh{
+    width: 35%;
+}
+
+.yt{
+    width: 65%;
+}
+.uyu{
+    display: inline-block;
+    width: 400px;
+    margin-top: 10px;
+    color: #20303C;
+}
+.zzzx{
+    color: #20303C;
+    padding-left: 20px;
+    display: inline-block;
+}
+.zzzx:hover{
+    color: #1d4ed8;
+    
+}
+
+.tytt{
+    margin-left: 90px;
+    font-size: 16px;
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    min-width: 180px; /* дліна */
+    height: 40px;/* висота кнопки */
+    border-radius: 5px;
+}
+.tytt:hover{
+    background-color: #4D33DE;
+}
+.iii{
+    text-decoration: none !important;
+    color: inherit !important;
+    color: #ffffff;
+}
+
+
+
+
+
+
+
+
+.zxz{
+    display: flex;
+    height: 50px;
+    padding-right: 25px;
+    padding-left: 40px;
+    align-items: center;
+}
+.bnb{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 549,5;
+    text-transform: uppercase;
+    color: #000000;
+    font-size: 37px;
+}
+.trtt{
+    text-decoration: none !important;
+    
+}
+
+
+
+
+.retreat{
+    background: linear-gradient(to bottom,
+        #ff9a9e 0%,    /* ніжний рожевий зверху */
+        #fad0c4 30%,   /* персиковий */
+        #fad0c4 50%,   /* залишаємо персиковий в середині */
+        #a1c4fd 80%,   /* блакитний */
+        #c2e9fb 100%   /* світло-блакитний внизу */
+    );
+    height: 100vh;     /* на весь екран (або скільки треба) */
+    width: 50%;
+    
+    
+}
+.ggg{
+    width: 50%;
+    height: 600px;
+
+}
+
+.jkj{/* Убрать силки з тексту */
+    text-decoration: none !important;
+    color: inherit !important;
+    font-size: 13px;
+}
+.rer{
+    text-decoration: none !important;
+    color: inherit !important;
+    padding-right: 30px;
+}
+.lkk{
+    text-decoration: none !important;
+    color: inherit !important;
+}
+.container {
+    display: flex;
+    background-color: #FAD9D9;
+    
+}
+
+.my-picture{
+     
+    width: 50%;
+    height: 50%;
+    border-radius: 25px;
+    
+
+
+    
+}
+.able{ /* Головна*/
+    font-size: 13px;
+    text-transform:uppercase;
+    display: flex;
+    justify-content: flex-end; 
+    margin-right: 50px;
+    margin-top: 40px;
+}
+.fdf{ /* Головна */
+    text-decoration: none !important;
+    color: inherit !important;  
+}
+
+.jkh{ /* Права частина блока */
+    
+    display:flex ;     
+    flex-direction: column;                 
+    justify-content: center;    
+    align-items: center; 
+    gap: 20px;
+
+}
+.kkkk{
+    display: flex;    
+    justify-content: space-around;
+    padding-top: 25px ;
+
+
+}
+.social-links{
+    list-style: none;
+    text-decoration: none !important;
+    
+}
+.qwq{
+    list-style: none;
+    border-bottom: none !important;
+    text-decoration: none !important;
+    outline: none !important; 
+    margin-right: 4px;
+    margin-left: 4px;
+}
+.YaS0jR{
+    width: 22px;
+    height: 22px;
+}
+
+.aaa{
+    font-size: 20px;
+    text-transform:uppercase;
+}
+.oa{
+    padding-left: 135px;
+    padding-bottom: 20px;
+}
+.bbb{
+    text-transform:uppercase;
+    font-size: 30px;
+    
+    
+}
+.rrr{
+    padding-left: 135px ;
+    padding-bottom: 10px;
+    padding-top: 70px;
+}
+.jjj{
+    
+    text-decoration: none !important;
+    color: inherit !important;
+}
+.button{ /* кнопки */
+    font-size: 14px;
+    background-color: white;
+    color: rgb(0, 0, 0);
+    min-width: 420px; /* дліна */
+    height: 45px;/* висота кнопки */
+    border-radius: 10px;/* ріже угол*/
+    margin-bottom: 5px;
+}
+.button:hover {
+    background-color: rgb(0, 0, 0); 
+    color: white;
+}
+.ree{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    padding-top: 70px;
+}
+.vvvv{
+    display: flex;
+    padding-left: 50px ;
+    padding-top: 20px;
+}
+.iji{
+    display: flex;
+}
+.yiy{
+    
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(to bottom, 
+        #c2e9fb 0%,     /* блакитний зверху */
+        #a1c4fd 40%, 
+        #fad0c4 100%    /* персиковий внизу */
+    );
+    width: 50%;
+}
+.uiu{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 45px;
+    
+    
+}
+
+.uuu{
+    background-color: #FAD9D9;
+    width: 50%; 
+    display: flex;
+    justify-content: center;
+}
+.mmm{
+    color: #000;
+    font-size: 15px;
+    padding-block: 1px;
+    padding-left: 3px;
+}
