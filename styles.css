@@ -1,4 +1,11 @@
 
+.bbb  {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
 .NSqIv {
     width: 28px;          /* розмір як на зразку */
     height: 28px;
@@ -40,11 +47,11 @@
 
 .yt{
     width: 65%;
+    
 }
 .uyu{
     display: inline-block;
     width: 400px;
-    margin-top: 10px;
     color: #20303C;
 }
 .zzzx{
@@ -83,11 +90,19 @@
 
 
 .zxz{
+    width: 100%;
+    margin-top: -10px;
+    margin-left: -10px;
+    position:fixed;
+    background-color: #ffffff;
     display: flex;
-    height: 50px;
+    height: 60px;
     padding-right: 25px;
     padding-left: 40px;
+    padding-top: 10px;
+    padding-bottom: 10px;
     align-items: center;
+    justify-content: center;
 }
 .bnb{
     font-family: 'Montserrat', sans-serif;
@@ -105,21 +120,29 @@
 
 
 .retreat{
-    background: linear-gradient(to bottom,
-        #ff9a9e 0%,    /* ніжний рожевий зверху */
-        #fad0c4 30%,   /* персиковий */
-        #fad0c4 50%,   /* залишаємо персиковий в середині */
-        #a1c4fd 80%,   /* блакитний */
-        #c2e9fb 100%   /* світло-блакитний внизу */
-    );
+    background: 
+        radial-gradient(circle at 20% 30%, #ff9a9e 0%, transparent 40%),
+        radial-gradient(circle at 80% 70%, #a1c4fd 0%, transparent 40%),
+        radial-gradient(circle at 50% 50%, #fad0c4 0%, transparent 50%),
+        radial-gradient(circle at 30% 80%, #ff9a9e 0%, transparent 40%),
+        radial-gradient(circle at 70% 20%, #c2e9fb 0%, transparent 40%),
+        radial-gradient(circle at 10% 60%, #ffd1ff 0%, transparent 40%),
+        radial-gradient(circle at 90% 40%, #a1c4fd 0%, transparent 40%);
+    background-blend-mode: screen;
+    
+    overflow: hidden;
     height: 100vh;     /* на весь екран (або скільки треба) */
     width: 50%;
+    margin-top: 60px;  
+    
+    
     
     
 }
 .ggg{
     width: 50%;
     height: 600px;
+    margin-top: 60px;
 
 }
 
@@ -140,7 +163,8 @@
 .container {
     display: flex;
     background-color: #FAD9D9;
-    
+    margin-right: -10px;
+    margin-left: -10px;
 }
 
 .my-picture{
@@ -250,18 +274,32 @@
 }
 .iji{
     display: flex;
+    margin-right: -10px;
 }
 .yiy{
     
     display: flex;
     justify-content: center;
-    background: linear-gradient(to bottom, 
-        #c2e9fb 0%,     /* блакитний зверху */
-        #a1c4fd 40%, 
-        #fad0c4 100%    /* персиковий внизу */
-    );
+    background: 
+                radial-gradient(circle at 20% 30%, #ff9a9e 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, #a1c4fd 0%, transparent 40%),
+                radial-gradient(circle at 50% 50%, #fad0c4 0%, transparent 50%),
+                radial-gradient(circle at 30% 80%, #ff9a9e 0%, transparent 40%),
+                radial-gradient(circle at 70% 20%, #c2e9fb 0%, transparent 40%),
+                radial-gradient(circle at 10% 60%, #ffd1ff 0%, transparent 40%),
+                radial-gradient(circle at 90% 40%, #a1c4fd 0%, transparent 40%);
+            background-blend-mode: screen;
+            background-attachment: fixed;
+            
+    
+    overflow: hidden;
     width: 50%;
+    margin-left: -5px;
+    margin-bottom: -10px;
+    padding-right: 5px;
 }
+
+
 .uiu{
     display: flex;
     justify-content: space-between;
@@ -275,10 +313,15 @@
     width: 50%; 
     display: flex;
     justify-content: center;
+    margin-bottom: -10px;
+    
+    
 }
 .mmm{
     color: #000;
     font-size: 15px;
     padding-block: 1px;
     padding-left: 3px;
+    
+    
 }
